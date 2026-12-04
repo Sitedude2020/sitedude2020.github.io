@@ -1,0 +1,377 @@
+{
+  "updated": "2026-12-03",
+  "items": [
+    {
+      "name": "DG Health Allergy Relief Loratadine ODT 30 ct",
+      "upc": "370030169849",
+      "date": "2026-12-03",
+      "category": "Allergy Relief"
+    },
+    {
+      "name": "DG Health Children's Allergy Relief Loratadine ODT 10 ct",
+      "upc": "370030169856",
+      "date": "2026-12-03",
+      "category": "Allergy Relief"
+    },
+    {
+      "name": "DG Health Children's Allergy Relief Nasal Spray 0.34 fl oz",
+      "upc": "370030169184",
+      "date": "2026-12-03",
+      "category": "Allergy Relief"
+    },
+    {
+      "name": "Frosted Flakes Freeze Dried Strawberry 11.6 oz",
+      "upc": "041192100536",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "General Mills Bluey Cereal 12 oz",
+      "upc": "016000227835",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Golden Crisp 14.75 oz",
+      "upc": "884912117625",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Lucky Charms Berry Charms 10.9 oz",
+      "upc": "016000209299",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Lucky Charms Rainbow Sprinkles 10.9 oz",
+      "upc": "016000228450",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Sweet Smiles Candy Sticks Chewy Bursts 4.2 oz",
+      "upc": "754177876325",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Sweet Smiles Lollipop RWB 5 ct",
+      "upc": "199284740006",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Sweet Smiles Lollipop RWB 5 ct",
+      "upc": "199264740006",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Taste of Nature Theater Box Chocolate Chip 2.6 oz",
+      "upc": "655956025654",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Taste of Nature Theater Box Cookies & Cream 2.6 oz",
+      "upc": "655956025678",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Trix Marshmallow 9.9 oz",
+      "upc": "016000220386",
+      "date": "2026-11-24",
+      "category": "Cereal, Candy & Snacks"
+    },
+    {
+      "name": "Clear Eyes Cooling Comfort 0.5 oz",
+      "upc": "678112101252",
+      "date": "2026-11-24",
+      "category": "Eye Care"
+    },
+    {
+      "name": "Clear Eyes Itch Relief 0.5 oz",
+      "upc": "678112659203",
+      "date": "2026-11-24",
+      "category": "Eye Care"
+    },
+    {
+      "name": "Clear Eyes Redness Relief 0.5 oz",
+      "upc": "678112254156",
+      "date": "2026-11-24",
+      "category": "Eye Care"
+    },
+    {
+      "name": "Clear Eyes Triple Action 0.5 oz",
+      "upc": "678112254330",
+      "date": "2026-11-24",
+      "category": "Eye Care"
+    },
+    {
+      "name": "Visine Total Comfort 0.5 oz",
+      "upc": "312547493864",
+      "date": "2026-11-24",
+      "category": "Eye Care"
+    },
+    {
+      "name": "Aveeno Baby Wash & Shampoo 8 oz",
+      "upc": "381370036654",
+      "date": "2026-11-24",
+      "category": "Baby & Personal Care"
+    },
+    {
+      "name": "Johnson's Baby Wash Sensitive 13.6 oz",
+      "upc": "381372021078",
+      "date": "2026-11-24",
+      "category": "Baby & Personal Care"
+    },
+    {
+      "name": "Summer's Eve Wash Sheer Floral 9 oz",
+      "upc": "041608002706",
+      "date": "2026-11-24",
+      "category": "Baby & Personal Care"
+    },
+    {
+      "name": "Alka-Seltzer Plus Cold & Flu Fizzy Chews 16 ct",
+      "upc": "016500601685",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Alka-Seltzer Plus Cough & Chest Fizz 20 ct",
+      "upc": "016500596165",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Alka-Seltzer Plus Cough & Sore Throat Chews 16 ct",
+      "upc": "016500601708",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Alka-Seltzer Plus Day/Night Liqui-Gels 20 ct",
+      "upc": "016500555315",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Alka-Seltzer Plus PowerMax Gel Day/Night 36 ct",
+      "upc": "016500585817",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Allegra Kids Berry Liquid 4 oz",
+      "upc": "041167424445",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Allegra Kids Grape Liquid 4 oz",
+      "upc": "041167424643",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Astepro Allergy Spray 60 dose",
+      "upc": "041100589927",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Claritin Child Chewables 10 ct",
+      "upc": "041100598776",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "DayQuil Intense Flu Black Cherry 12 oz",
+      "upc": "323900041875",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "DG Health Cough Drops Vapor Menthol 45 ct",
+      "upc": "072084068085",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "DG Health Electrolyte Powder 6 ct",
+      "upc": "037600114226",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "DG Health Infant Ibuprofen Berry 0.5 oz",
+      "upc": "370030167609",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "DG Health Mucus & Sinus PE 60 ct",
+      "upc": "023513817309",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "DG Health Severe Cold Powder 6 ct",
+      "upc": "370030640997",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "DG Health Severe Cough Nighttime 6 ct",
+      "upc": "370030657780",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "DG Health Vitamin C Drops 30 ct",
+      "upc": "072084069006",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Emergen-C Immune Plus 30 ct",
+      "upc": "885898330251",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Force Factor Smarter Greens 0.338 oz",
+      "upc": "810126661746",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Halls Menthol 30 ct",
+      "upc": "312546629363",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Mucinex Nightshift Caplets 20 ct",
+      "upc": "363824995267",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Nasacort 30 Day 0.37 oz",
+      "upc": "041167580035",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "NyQuil Intense Flu Black Cherry 12 oz",
+      "upc": "323900041868",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Pedia-Lax Watermelon 30 ct",
+      "upc": "301320006551",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Pepto Bismol Kids Gummies 24 ct",
+      "upc": "301490002506",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Rexall Allergy 24 Hr 30 ct",
+      "upc": "359726915328",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Rexall Allergy Mini Tabs 100 ct",
+      "upc": "350844329929",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Ricola Sugar Free Lemon Mint 45 ct",
+      "upc": "036602302457",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Robitussin DM Child Nighttime 4 oz",
+      "upc": "300318692134",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Robitussin Soft Chews Daytime 10 ct",
+      "upc": "300310340774",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Tylenol Child Cold Multi Symptom 4 oz",
+      "upc": "300450391056",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks Inhaler Non-Medicated 2 ct",
+      "upc": "323900039247",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks Kids Cold & Flu Nighttime Honey 8 oz",
+      "upc": "323900042704",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks VapoCool Drops Cherry 18 ct",
+      "upc": "323900043404",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks VapoCool Spray 6 oz",
+      "upc": "323900040632",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks VapoRub Lavender 1.76 oz",
+      "upc": "323900039209",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks VapoStick Kids 1.25 oz",
+      "upc": "323900033481",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Xyzal Child Liquid 5 oz",
+      "upc": "041167353011",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Zarbee's Kids Cough & Mucus 4 oz",
+      "upc": "300450664075",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Zyrtec Child Dissolve Tabs 12 ct",
+      "upc": "300450242136",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    }
+  ]
+}
