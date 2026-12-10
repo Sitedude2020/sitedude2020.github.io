@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "name": "Hershey’s Almond Giant Bar, 7.37 oz",
+      "upc": "034000191482",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Jolly Rancher Gummies, 3.7 oz",
+      "upc": "010700858375",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Shaq-A-Licious Original Gummies, 6.2 oz",
+      "upc": "010700703651",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Kit Kat Snack Size, 4.4 oz",
+      "upc": "034000451685",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Jolly Rancher Very Berry Gummies, 3.4 oz",
+      "upc": "010700702975",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Hershey’s All Time Greats, 3.96 oz",
+      "upc": "034000290505",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Hershey’s Snack Size Candy, 4.5 oz",
+      "upc": "034000071029",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Twizzlers Pull ‘N’ Peel Cherry, 4.2 oz",
+      "upc": "034000006397",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Hershey’s SUP Bark, 6 oz",
+      "upc": "034000454683",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
+    {
+      "name": "Reese’s SUP Bark, 6 oz",
+      "upc": "034000455027",
+      "date": "2026-12-08",
+      "category": "Candy"
+    },
     {
       "name": "DG Health Allergy Relief Loratadine ODT 30 ct",
       "upc": "370030169849",
