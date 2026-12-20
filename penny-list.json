@@ -1,402 +1,6 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-08",
   "items": [
-    {
-      "name": "Harvest Paper Dinner Plates",
-      "upc": "430002409189",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Harvest Paper Dessert Plates",
-      "upc": "430002409196",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Harvest Paper Lunch Napkins",
-      "upc": "430002409219",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Harvest Paper Beverage Napkins",
-      "upc": "430002409202",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Harvest Plastic Party Cups",
-      "upc": "430002409240",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Harvest Plastic Tablecovers",
-      "upc": "430002409264",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Fall Party Treat & Favor Bags",
-      "upc": "430002409318",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Autumn Garland & Banner Kit",
-      "upc": "430002409349",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Hanging Swirl Decorations",
-      "upc": "430002409356",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Harvest Paper Serving Bowls & Platters",
-      "upc": "430002409288",
-      "date": "2026-12-22",
-      "category": "Harvest Party"
-    },
-    {
-      "name": "Women's White & Purple Checkered Cozy Slipper Boots",
-      "upc": "194284072058",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Women's Heather Gray 'Pumpkin Spice' Sweatshirt",
-      "upc": "198647664188",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Tan 'Whatever Spices Your Pumpkin' Tumbler w/ Straw",
-      "upc": "198647664003",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Checkerboard Pumpkin Ladies' Crew Socks",
-      "upc": "430002424809",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Cup Print Ladies' Crew Socks",
-      "upc": "430002424823",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Car Print Ladies' Crew Socks",
-      "upc": "430002424793",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Maple Leaves Ladies' Crew Socks",
-      "upc": "430002424816",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Cup Print Ladies' Low-Cut Socks",
-      "upc": "430002424779",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Maple Leaves Ladies' Low-Cut Socks",
-      "upc": "430002424762",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Squirrel Ladies' Low-Cut Socks",
-      "upc": "430002424786",
-      "date": "2026-12-22",
-      "category": "Harvest Apparel"
-    },
-    {
-      "name": "Green Pie Pan with Spatula",
-      "upc": "430002405945",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "White Ceramic Sugar Canister & Spoon",
-      "upc": "430002405600",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Floral Print Pie Plate",
-      "upc": "430002405655",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Printed Round Melamine Serving Bowl",
-      "upc": "430002405853",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Green Coffee Mug 14 oz",
-      "upc": "430002405693",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Transparent Glass Tumbler",
-      "upc": "430002405747",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Deer Print Melamine Appetizer Plate",
-      "upc": "430002420214",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Mallard Print Melamine Appetizer Plate",
-      "upc": "430002420221",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Rectangular Turkey Wood Tray 10x15",
-      "upc": "430002405242",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Deer Print Round Pot Holder",
-      "upc": "430002405327",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Green Pumpkin Round Trivets 2 ct",
-      "upc": "430002405518",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Floral PEVA Tablecloth 52x70",
-      "upc": "430002405549",
-      "date": "2026-12-22",
-      "category": "Holly Williams Kitchenware"
-    },
-    {
-      "name": "Indoor Electric S'mores Maker",
-      "upc": "430002421903",
-      "date": "2026-12-22",
-      "category": "S'mores Collection"
-    },
-    {
-      "name": "Hershey's S'mores Plush Throw Blanket",
-      "upc": "430002422016",
-      "date": "2026-12-22",
-      "category": "S'mores Collection"
-    },
-    {
-      "name": "Ceramic Smiling Marshmallow Mug",
-      "upc": "430002421712",
-      "date": "2026-12-22",
-      "category": "S'mores Collection"
-    },
-    {
-      "name": "Campfire S'mores Scented Jar Candle",
-      "upc": "430002421880",
-      "date": "2026-12-22",
-      "category": "S'mores Collection"
-    },
-    {
-      "name": "S'mores Salt & Pepper Shakers",
-      "upc": "430002421651",
-      "date": "2026-12-22",
-      "category": "S'mores Collection"
-    },
-    {
-      "name": "S'mores Tabletop & Kitchen Decor",
-      "upc": "430002421545",
-      "date": "2026-12-22",
-      "category": "S'mores Collection"
-    },
-    {
-      "name": "Green Plush Pumpkin",
-      "upc": "430002413124",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Orange Cord Pumpkin",
-      "upc": "430002413605",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Orange Transparent Pumpkin Jar",
-      "upc": "430002412097",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Yellow Transparent Pumpkin Jar",
-      "upc": "430002412073",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Pumpkin Shaped Coir Doormat",
-      "upc": "430002398377",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Turkey Shaped Coir Doormat",
-      "upc": "430002398384",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Pumpkin Pie 3 oz Jar Candle",
-      "upc": "430002417689",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Hanging Sunflower Decor",
-      "upc": "430002403651",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Highland Cow Ceramic Ramekin",
-      "upc": "430002411632",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Stacked Pumpkin Wall Signs",
-      "upc": "430002413209",
-      "date": "2026-12-22",
-      "category": "Harvest Home & Seasonal"
-    },
-    {
-      "name": "Checkered 40 oz Tumbler with Straw",
-      "upc": "430002405907",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Deer Print 14 oz Coffee Mug",
-      "upc": "430002405716",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Ceramic Round Utensil Holder",
-      "upc": "430002405617",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Clear Glass Spice Jar",
-      "upc": "430002405808",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Cream Mini Photo Frame",
-      "upc": "847279072198",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Deer Print Kitchen Towel",
-      "upc": "430002405365",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Deer Print Wood Tray",
-      "upc": "430002405259",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Checks Ruffle Placemat",
-      "upc": "430002405525",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Ember 10 oz Scented Candle",
-      "upc": "847279071986",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Fireside 10 oz Scented Candle",
-      "upc": "847279071993",
-      "date": "2026-12-22",
-      "category": "Holly Williams Fall"
-    },
-    {
-      "name": "Football Gnome Cow Figurine",
-      "upc": "430002388712",
-      "date": "2026-12-22",
-      "category": "Football"
-    },
-    {
-      "name": "Football Gnome Boy Figurine",
-      "upc": "430002388729",
-      "date": "2026-12-22",
-      "category": "Football"
-    },
-    {
-      "name": "Cow with Football Helmet Figurine",
-      "upc": "430002388675",
-      "date": "2026-12-22",
-      "category": "Football"
-    },
-    {
-      "name": "20 oz Football Season Coffee Mug",
-      "upc": "430002388439",
-      "date": "2026-12-22",
-      "category": "Football"
-    },
-    {
-      "name": "Football Helmet Word Block",
-      "upc": "430002388637",
-      "date": "2026-12-22",
-      "category": "Football"
-    },
-    {
-      "name": "Flare Light-Up Football",
-      "upc": "810013719239",
-      "date": "2026-12-22",
-      "category": "Football"
-    },
-    {
-      "name": "Ready Set & Eat Kitchen Towel",
-      "upc": "430002399701",
-      "date": "2026-12-22",
-      "category": "Football"
-    },
-    {
-      "name": "Football Air Pump",
-      "upc": "430001880965",
-      "date": "2026-12-22",
-      "category": "Football"
-    },
     {
       "name": "Hershey’s Almond Giant Bar, 7.37 oz",
       "upc": "034000191482",
@@ -749,4 +353,85 @@
       "name": "Rexall Allergy Mini Tabs 100 ct",
       "upc": "350844329929",
       "date": "2026-11-24",
-      "cat
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Ricola Sugar Free Lemon Mint 45 ct",
+      "upc": "036602302457",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Robitussin DM Child Nighttime 4 oz",
+      "upc": "300318692134",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Robitussin Soft Chews Daytime 10 ct",
+      "upc": "300310340774",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Tylenol Child Cold Multi Symptom 4 oz",
+      "upc": "300450391056",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks Inhaler Non-Medicated 2 ct",
+      "upc": "323900039247",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks Kids Cold & Flu Nighttime Honey 8 oz",
+      "upc": "323900042704",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks VapoCool Drops Cherry 18 ct",
+      "upc": "323900043404",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks VapoCool Spray 6 oz",
+      "upc": "323900040632",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks VapoRub Lavender 1.76 oz",
+      "upc": "323900039209",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Vicks VapoStick Kids 1.25 oz",
+      "upc": "323900033481",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Xyzal Child Liquid 5 oz",
+      "upc": "041167353011",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Zarbee's Kids Cough & Mucus 4 oz",
+      "upc": "300450664075",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    },
+    {
+      "name": "Zyrtec Child Dissolve Tabs 12 ct",
+      "upc": "300450242136",
+      "date": "2026-11-24",
+      "category": "Cold, Flu, Allergy & Wellness"
+    }
+  ]
+}
